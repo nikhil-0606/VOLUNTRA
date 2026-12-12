@@ -21,6 +21,7 @@ import AnimatedCounter from '../components/AnimatedCounter';
 import { CATEGORIES, CATEGORY_META, DEMO_PLATFORM_IMPACT } from '../data/seedData';
 import { voluntraService } from '../services/voluntraService';
 import { useAuth } from '../context/AuthContext';
+import { assetUrl } from '../lib/assetUrl';
 
 export default function HomePage() {
   const { user } = useAuth();
@@ -190,7 +191,7 @@ export default function HomePage() {
             <div className="lg:col-span-6 relative">
               <div className="relative rounded-[2rem] overflow-hidden border border-cream-300 bg-white p-2.5 shadow-elevated">
                 <img
-                  src="/images/hero-volunteers.jpg"
+                  src={assetUrl('images/hero-volunteers.jpg')}
                   alt="Volunteers collaborating outdoors planting trees and packing community supplies"
                   className="h-[340px] sm:h-[440px] w-full rounded-[1.5rem] object-cover"
                 />

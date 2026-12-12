@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { Target, Eye, HeartHandshake, ShieldCheck, Layers, ArrowRight } from 'lucide-react';
 import ImpactSection from '../components/ImpactSection';
+import { assetUrl } from '../lib/assetUrl';
 
 const PROBLEMS_SOLVED = [
   {
@@ -49,7 +50,7 @@ export default function AboutPage() {
             <div className="lg:col-span-6">
               <div className="rounded-[2rem] overflow-hidden border border-cream-300 bg-white p-2.5 shadow-elevated">
                 <img
-                  src="/images/about-community.jpg"
+                  src={assetUrl('images/about-community.jpg')}
                   alt="Nonprofit coordinators and volunteers planning neighborhood outreach together"
                   className="h-[320px] sm:h-[380px] w-full rounded-[1.5rem] object-cover"
                 />

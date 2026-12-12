@@ -8,6 +8,7 @@ import {
   CATEGORY_META,
 } from '../data/seedData';
 import { isSupabaseConfigured, supabase } from '../lib/supabaseClient';
+import { assetUrl } from '../lib/assetUrl';
 
 const STORAGE_KEYS = {
   users: 'voluntra_users_v1',
@@ -357,7 +358,7 @@ export const voluntraService = {
       ...opp,
       organizationName: orgMap[opp.organizationId]?.name || 'Partner Organization',
       organizationVerified: orgMap[opp.organizationId]?.verified ?? true,
-      imageUrl: opp.imageUrl || CATEGORY_META[opp.category]?.image || '/images/hero-volunteers.jpg',
+      imageUrl: opp.imageUrl || CATEGORY_META[opp.category]?.image || assetUrl('images/hero-volunteers.jpg'),
     }));
   },
 
@@ -429,7 +430,7 @@ export const voluntraService = {
           short_description: payload.shortDescription.trim(),
           full_description: payload.fullDescription.trim(),
           requirements: payload.requirements || [],
-          image_url: CATEGORY_META[payload.category]?.image || '/images/cat-community.jpg',
+          image_url: CATEGORY_META[payload.category]?.image || assetUrl('images/cat-community.jpg'),
           featured: Boolean(payload.featured),
           status: 'open',
         })
@@ -454,7 +455,7 @@ export const voluntraService = {
       shortDescription: payload.shortDescription.trim(),
       fullDescription: payload.fullDescription.trim(),
       requirements: payload.requirements || [],
-      imageUrl: CATEGORY_META[payload.category]?.image || '/images/cat-community.jpg',
+      imageUrl: CATEGORY_META[payload.category]?.image || assetUrl('images/cat-community.jpg'),
       featured: Boolean(payload.featured),
       status: 'open',
       createdAt: new Date().toISOString(),

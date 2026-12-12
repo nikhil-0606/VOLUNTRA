@@ -1,3 +1,5 @@
+import { assetUrl } from '../lib/assetUrl';
+
 export const CATEGORIES = [
   'Education',
   'Environment',
@@ -12,43 +14,43 @@ export const CATEGORY_META = {
   Education: {
     color: 'bg-sky-50 text-sky-800 border-sky-200',
     accent: 'from-sky-600 to-teal-600',
-    image: '/images/cat-education.jpg',
+    image: assetUrl('images/cat-education.jpg'),
     summary: 'Mentorship, literacy programs, and youth digital skills.',
   },
   Environment: {
     color: 'bg-emerald-50 text-emerald-800 border-emerald-200',
     accent: 'from-forest-600 to-emerald-500',
-    image: '/images/cat-environment.jpg',
+    image: assetUrl('images/cat-environment.jpg'),
     summary: 'Reforestation, urban parks, and waterway conservation.',
   },
   Healthcare: {
     color: 'bg-rose-50 text-rose-800 border-rose-200',
     accent: 'from-rose-600 to-teal-600',
-    image: '/images/cat-healthcare.jpg',
+    image: assetUrl('images/cat-healthcare.jpg'),
     summary: 'Mobile wellness clinics, senior care, and health outreach.',
   },
   'Animal Welfare': {
     color: 'bg-amber-50 text-amber-800 border-amber-200',
     accent: 'from-amber-600 to-teal-600',
-    image: '/images/cat-animals.jpg',
+    image: assetUrl('images/cat-animals.jpg'),
     summary: 'Shelter care, adoption events, and wildlife rehabilitation.',
   },
   'Community Development': {
     color: 'bg-teal-50 text-teal-800 border-teal-200',
     accent: 'from-teal-600 to-forest-600',
-    image: '/images/cat-community.jpg',
+    image: assetUrl('images/cat-community.jpg'),
     summary: 'Neighborhood revitalization, housing support, and civic hubs.',
   },
   'Food Distribution': {
     color: 'bg-lime-50 text-lime-800 border-lime-200',
     accent: 'from-lime-600 to-forest-600',
-    image: '/images/cat-food.jpg',
+    image: assetUrl('images/cat-food.jpg'),
     summary: 'Community pantries, fresh produce drives, and hot meals.',
   },
   'Disaster Relief': {
     color: 'bg-orange-50 text-orange-800 border-orange-200',
     accent: 'from-orange-600 to-teal-600',
-    image: '/images/cat-disaster.jpg',
+    image: assetUrl('images/cat-disaster.jpg'),
     summary: 'Emergency kits, rapid logistics, and resilience preparedness.',
   },
 };
@@ -211,7 +213,7 @@ export const SEED_OPPORTUNITIES = [
     fullDescription:
       'Join GreenRoots Alliance for a morning of hands-on watershed stewardship. Tools, gloves, hydration stations, and a brief ecological orientation are provided on-site. Families and first-time volunteers are warmly welcome.',
     requirements: ['Closed-toe shoes', 'Reusable water bottle', 'Outdoor-ready clothing'],
-    imageUrl: '/images/cat-environment.jpg',
+    imageUrl: assetUrl('images/cat-environment.jpg'),
     featured: true,
     status: 'open',
     createdAt: '2026-11-28T09:00:00Z',
@@ -232,7 +234,7 @@ export const SEED_OPPORTUNITIES = [
     fullDescription:
       'Volunteers work one-on-one or in small groups of 2-3 students aged 7 to 11. All curriculum guides and books are prepared by our educators so you can focus on encouragement and connection.',
     requirements: ['Patience and warmth', 'Basic orientation completed online'],
-    imageUrl: '/images/cat-education.jpg',
+    imageUrl: assetUrl('images/cat-education.jpg'),
     featured: true,
     status: 'open',
     createdAt: '2026-11-30T11:20:00Z',
@@ -253,7 +255,7 @@ export const SEED_OPPORTUNITIES = [
     fullDescription:
       'Every Saturday morning, Harvest Table turns surplus regional produce into dignified, balanced grocery boxes. Volunteers work in upbeat warehouse teams to inspect quality, pack boxes, and load community vans.',
     requirements: ['Ability to lift up to 20 lbs optional', 'Comfortable sneakers'],
-    imageUrl: '/images/cat-food.jpg',
+    imageUrl: assetUrl('images/cat-food.jpg'),
     featured: true,
     status: 'open',
     createdAt: '2026-12-01T14:00:00Z',
@@ -274,7 +276,7 @@ export const SEED_OPPORTUNITIES = [
     fullDescription:
       'Non-clinical volunteers play an essential role in making our mobile wellness clinics welcoming and stress-free. You will help greet guests, assist with intake forms, distribute care packages, and guide visitors between stations.',
     requirements: ['Friendly communication skills', 'Bilingual speakers especially appreciated'],
-    imageUrl: '/images/cat-healthcare.jpg',
+    imageUrl: assetUrl('images/cat-healthcare.jpg'),
     featured: true,
     status: 'open',
     createdAt: '2026-12-03T10:15:00Z',
@@ -295,7 +297,7 @@ export const SEED_OPPORTUNITIES = [
     fullDescription:
       'Our weekend adoption showcase helps dozens of rescued pets find loving homes. Volunteers receive a 20-minute safety briefing on animal handling before pairing with shelter dogs for outdoor walks and meet-and-greets.',
     requirements: ['Love for animals', 'Age 18+ for dog handling'],
-    imageUrl: '/images/cat-animals.jpg',
+    imageUrl: assetUrl('images/cat-animals.jpg'),
     featured: false,
     status: 'open',
     createdAt: '2026-12-05T16:40:00Z',
@@ -316,7 +318,7 @@ export const SEED_OPPORTUNITIES = [
     fullDescription:
       'No prior painting or woodworking experience needed! Local artists and master builders will lead stations for sanding, priming, painting, and assembling accessible raised garden beds for neighborhood families.',
     requirements: ['Clothes that can get paint-splattered', 'Enthusiasm to collaborate'],
-    imageUrl: '/images/cat-community.jpg',
+    imageUrl: assetUrl('images/cat-community.jpg'),
     featured: false,
     status: 'open',
     createdAt: '2026-12-07T08:45:00Z',
@@ -337,7 +339,7 @@ export const SEED_OPPORTUNITIES = [
     fullDescription:
       'Preparedness saves lives before severe weather strikes. Join our logistics hub to pack, quality-check, and palletize family emergency kits ready for immediate dispatch to vulnerable coastal and rural communities.',
     requirements: ['Team spirit', 'Closed-toe shoes'],
-    imageUrl: '/images/cat-disaster.jpg',
+    imageUrl: assetUrl('images/cat-disaster.jpg'),
     featured: false,
     status: 'open',
     createdAt: '2026-12-08T13:10:00Z',
@@ -358,7 +360,7 @@ export const SEED_OPPORTUNITIES = [
     fullDescription:
       'Connect from anywhere over secure video breakout rooms. Each volunteer is paired with 1-2 learners seeking practical digital skills to transition into stable employment.',
     requirements: ['Stable internet connection', 'Laptop with webcam'],
-    imageUrl: '/images/cat-education.jpg',
+    imageUrl: assetUrl('images/cat-education.jpg'),
     featured: false,
     status: 'open',
     createdAt: '2026-12-09T17:00:00Z',
@@ -379,7 +381,7 @@ export const SEED_OPPORTUNITIES = [
     fullDescription:
       'An uplifting kitchen shift where volunteers assist with vegetable prep, dining room hospitality, and warm meal packaging for homebound elders.',
     requirements: ['Hair tied back', 'Food safety briefing on arrival'],
-    imageUrl: '/images/cat-food.jpg',
+    imageUrl: assetUrl('images/cat-food.jpg'),
     featured: false,
     status: 'open',
     createdAt: '2026-12-10T10:00:00Z',
@@ -400,7 +402,7 @@ export const SEED_OPPORTUNITIES = [
     fullDescription:
       'Combine active shoreline restoration with simple ecological tracking. All cleanup gear and water-testing strips are supplied on-site.',
     requirements: ['Weatherproof jacket', 'Sturdy footwear'],
-    imageUrl: '/images/cat-environment.jpg',
+    imageUrl: assetUrl('images/cat-environment.jpg'),
     featured: false,
     status: 'open',
     createdAt: '2026-12-11T09:30:00Z',
