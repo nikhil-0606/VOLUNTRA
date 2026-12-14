@@ -1,6 +1,6 @@
 # VOLUNTRA — Small Acts. Big Impact.
 
-**Live Site:** https://nikhil-0606.github.io/VOLUNTRA/
+**Live Site:** https://voluntra-teal.vercel.app/
 
 A modern volunteering platform connecting volunteers with verified NGOs, charities, and community initiatives.
 
